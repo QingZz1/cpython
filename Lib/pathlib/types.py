@@ -188,7 +188,7 @@ class _JoinablePath(ABC):
         for providing empty string to with_suffix.
         """
         return self.with_suffix('')
-    
+
     @property
     def parts(self):
         """An object providing sequence-like access to the
