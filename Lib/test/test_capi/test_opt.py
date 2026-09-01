@@ -42,8 +42,10 @@ def get_first_executor(func):
 
 
 def iter_opnames(ex):
-    for item in ex:
-        yield item[0]
+    try:
+        return (item[0] for item in ex)
+    except TypeError:
+        return iter(ex)
 
 
 def get_opnames(ex):
